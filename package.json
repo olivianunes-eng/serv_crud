@@ -13,10 +13,13 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "bugs": {
     "url": "https://github.com/olivianunes-eng/serv_crud/issues"
   },
-  "homepage": "https://github.com/olivianunes-eng/serv_crud#readme"
+  "homepage": "https://github.com/olivianunes-eng/serv_crud#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
